@@ -20,6 +20,7 @@ project:
         - file: organise/org_02_trust_in_ubicomp.md
         - file: organise/org_03_lifecycle.md
         - file: organise/org_04_definition.md
+        - file: organise/org_05_failure_modes.md
     - title: Operationalise
       children:
         - file: operationalise/ops_01_design.md
@@ -42,13 +43,22 @@ project:
         - file: operationalise/ops_15_evals.md
         - file: operationalise/ops_16_runtime_controls.md
         - file: operationalise/ops_17_governance_as_code.md
+        - file: operationalise/ops_18_traceability.md
+        - file: operationalise/ops_19_governance_structure.md
     - title: Observe
       children:
         - file: observe/obs_01_right_metrics.md
-        - file: observe/obs_02_dashboard.md
+        - file: observe/obs_02_monitoring.md
         - file: observe/obs_03_incident_management.md
         - file: observe/obs_04_roi_for_rai.md
         - file: observe/obs_05_regulatory_context.md
+        - file: observe/obs_06_assurance.md
+    - title: Field Notes
+      children:
+        - file: field-notes/ai-in-sdlc.md
+    - title: Working Notes
+      children:
+        - file: working-notes/fsf.md
     - file: references.md
 
 site:
