@@ -178,6 +178,9 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
+# Mermaid diagrams are generated during the documentation build.
+diagrams/*.svg
+
 # pytype static type analyzer
 .pytype/
 
