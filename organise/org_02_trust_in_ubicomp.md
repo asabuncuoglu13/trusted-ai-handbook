@@ -18,6 +18,19 @@ These challenges have started emerging in the early 90s, and have grown with the
 
 * _Feedback_ means informing people when and what information about them is being captured, and who is receiving it.
 * _Control_ means empowering people to stipulate what information they project and who can access it. 
+
+
+### Engineering the Future: A Call to Action
+
+In the early days of personal computing and the web—from Nelson’s counterculture vision in *Dream Machines* [3](#nelson-computer-lib) to Weiser's ubiquitous computing [4](#weiser-computer), the computing community actively has been working on shaping the underlying concepts and infrastructure of _ambient intelligence_ through open, modular, and human-centric components.
+
+AI requires a similar proactive engineering ethos today:
+
+* Treat AI as infrastructure and its safety as a public good. Design systems with high obligations toward public utility, safety guarantees, and robust failure boundaries.
+* Build functional and behavioural capabilities concurrently. Refuse to separate capability development from reliability and alignment.
+* Measure what matters. Move beyond commercial metrics to evaluate systemic quality, fairness, and robustness across parent and child systems.
+
+By framing AI not just as a product to be sold, but as public infrastructure to be engineered, we can move beyond relying on a handful of organisations to _make better AI_ and instead work together towards _making things better_.
  
 **TODO:**
 

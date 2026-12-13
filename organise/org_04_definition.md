@@ -3,8 +3,10 @@
 ````{card}
 This article aligns its terminology primarily with the following frameworks and definitions:
 - [FSSCC AI Lexicon](https://fsscc.org/wp-content/uploads/2026/02/AIEOG-AI-Lexicon-February-2026.pdf)
-- [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)
+- [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) 
 - [OECD AI System Definition](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf)
+- NIST also maintains a list of definitions here: [The Language of Trustworthy AI](https://docs.google.com/spreadsheets/d/e/2PACX-1vTRBYglcOtgaMrdF11aFxfEY3EmB31zslYI4q2_7ZZ8z_1lKm7OHtF0t4xIsckuogNZ3hRZAaDQuv_K/pubhtml#gid=0)
+- Allison-Hope, Dunstan, et al. "Ten Insights From Other Domains That Inform Responsible AI Frameworks." Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society. Vol. 8. No. 1. 2025. https://ojs.aaai.org/index.php/AIES/article/download/36534/38672
 ````
 
 In this handbook, *trusted AI* is used as a broad umbrella concept that encompasses safe, responsible[^rai], equitable, and trustworthy[^airmf] development. The term "trusted" also highlights the interactional dimension of AI systems: a technically trustworthy product does not automatically generate trust in practice, and conversely, a system with limited technical safeguards can still be trusted when it is supported by a sound sociotechnical design. These concepts do not have rigid boundaries; rather, they overlap substantially and reinforce one another in practice.
@@ -59,11 +61,26 @@ Social Interactions:
 * **Public:** The effect the AI has on society at large, including impact on employment, democratic processes, social structures, and collective well-being.
 * **Individual:** How the AI affects a single person's rights, dignity, autonomy, and well-being, including informed consent and agency.
 
+## X Does Not Guarantee Y
 
+It is tempting to assume that improving the reliability of a system or one of its components will automatically make the system safer. Reliability describes whether a system performs consistently under specified conditions, whereas safety concerns whether its operation avoids unacceptable harm.
 
+All these properties above are therefore distinct. A system may perform consistently and accurately, yet remain unsafe if it produces harmful outcomes, operates outside appropriate conditions, or lacks adequate safeguards. Reliability may support safety, but it is neither sufficient for it nor a substitute for it. This distinction is a core principle of systems safety: avoiding failure is not the same as preventing harm [^leveson].
 
+## Trust Requires Rigour
 
+{cite}`olteanu_rigor_2025`
+
+|Facet of rigor | What the facet is concerned with | What the facet asks for |
+| ------------- | -------------------------------- | ----------------------- |
+| Epistemic rigor (§2.1) | What background knowledge informs which problems are addressed and how? | Is the background knowledge clearly and explicitly communicated? Is the background knowledge appropriate, well-justified, and appropriately applied?|
+| Normative rigor (§2.2) | Which disciplinary, community, organizational, or personalnorms, standards, values, or beliefs influence the work and how? | Are these norms, standards, values, or beliefs clearly and explicitly communicated? Are these norms, standards, values, or beliefs appropriate & appropriately followed? |
+| Conceptual rigor (§2.3) | Which theoretical constructs are under investigation? | Are the theoretical constructs clearly and explicitly articulated? Are the theoretical constructs appropriate and well-justified? |
+| Methodological rigor (§2.4) | Which methods are being used? | Are these methods and their use clearly and explicitly described? Are these methods appropriate, well-justified and appropriately applied?|
+ Reporting rigor (§2.5) | What are the research findings? |Are the research findings clearly communicated? Is the presentation of research findings appropriate and well-justified? |
+ Interpretative rigor (§2.6) | What inferences are being drawn from the research findings? | Are these inferences clearly and explicitly communicated? Are these inferences appropriate and well-justified? |
 
 [^airmf]: The trustworthy AI definition is based on NIST's AI RMF: https://www.nist.gov/itl/ai-risk-management-framework
 [^rai]: RAI definition is based on a combination of industry best practices, including [Google](https://research.google/teams/responsible-ai/), (Microsoft)(https://www.microsoft.com/en-us/ai/responsible-ai), [Accenture](https://www.accenture.com/gb-en/case-studies/data-ai/blueprint-responsible-ai)
 [^iai]: The inclusiveness is based on inclusive HCI principles of [Microsoft](https://inclusive.microsoft.design/)
+[^leveson]: Leveson, Nancy G. Engineering a Safer World: Systems Thinking Applied to Safety. MIT Press, 2011, p. 28.

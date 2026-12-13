@@ -27,7 +27,7 @@ This article draws four lessons from that history—managing complexity, reusing
 
 Software is domain-dependent. It interacts with its environment, changes that environment, and is changed in return. The relationship between a software system and the world it inhabits is not fixed at design time. It evolves, and the software must evolve with it. This characteristic brings the inherent complexity of software systems.
 
-Formal verification can establish that a system satisfies specified properties under stated assumptions, but it does not by itself establish that the specifications are complete or appropriate. Formal methods support assurance in suitable contexts; they do not eliminate the need for engineering judgment. AI risk management likewise calls for context-sensitive identification, measurement, and management of risks rather than a single assurance technique {cite}`nist_ai_rmf_2023`.
+Formal verification can establish a level of trust in this continously changing complex environment. It is an assurance for whether a system satisfies specified properties under stated assumptions, but it does not by itself establish that the specifications are complete or appropriate. Formal methods support assurance in suitable contexts; they do not eliminate the need for engineering judgment. AI risk management likewise calls for context-sensitive identification, measurement, and management of risks rather than a single assurance technique {cite}`nist_ai_rmf_2023`.
 
 > Detailed knowledge of arcane system interfaces and languages is no substitute for knowing how to apply fundamental design principles. - Parnas
 
