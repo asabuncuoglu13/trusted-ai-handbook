@@ -21,6 +21,16 @@ This handbook is a work-in-progress. You can contribute by opening issues and su
 
 This book assumes a baseline understanding of computing systems and enterprise operations. All contributions should mirror this scope and tone. Visualise the audience as a new STEM graduate entering an organisation. And this person is someone particularly curious about engineering best practices and ethics of technology. They want to develop the system with best practices while still care about the societal and environmental impact. The articles of this handbook will nurture that curiosity through clear guidance, accessible resources, and an appropriate level of technical detail. (This explanation should be useful for any AI proofreading as well!)
 
+## Scope of the book
+
+The meaning of AI trust, safety, and security varies across disciplines and organisational contexts. Three main perspectives emerge:
+
+1. **Frontier labs** view trusted AI as providers of the technology.
+2. **Enterprises** view trusted AI through the lens of deploying the technology.
+3. **Public-sector organisations** view trusted AI as a foundation for critical infrastructure.
+
+This book focuses primarily on the enterprise perspective: how organisations can deploy AI safely and responsibly. It will also address AI as critical infrastructure and connect enterprise practices with relevant frontier research as new capabilities become available to organisations at an increasing pace. However, articles will primarily focus on enterprise deployment and use of trusted AI.
+
 ## Organisation of the book
 
 Trust is multifaceted, and building it requires collaboration across disciplines. Organising the knowledge so it is both digestible for readers and maintainable for authors is therefore challenging. To provide a practical starting point, this book will be organised into three parts: Organise, Operationalise, and Observe.
