@@ -18,9 +18,10 @@ project:
         - file: organise/org_00_what_do_we_want_from_ai.md
         - file: organise/org_01_learning_from_se.md
         - file: organise/org_02_trust_in_ubicomp.md
-        - file: organise/org_03_lifecycle.md
         - file: organise/org_04_definition.md
         - file: organise/org_05_failure_modes.md
+        - file: organise/org_06_risk.md
+        - file: organise/org_07_interaction_guidelines.md
     - title: Operationalise
       children:
         - file: operationalise/ops_01_design.md
