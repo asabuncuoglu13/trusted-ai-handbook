@@ -10,6 +10,8 @@ description: "My notes on establishing the right human oversight mechanism in ag
 
 [![hackmd-github-sync-badge](https://hackmd.io/JKx5FYy1T8S5X9p0AAm6KQ/badge)](https://hackmd.io/@j5E9lRB-RFmXy2lzUosX4Q/human-oversight-1 )
 
+Human–AI interaction varies across systems because the people using and overseeing them bring different experiences, domain expertise, and background knowledge. When a system is designed around those differences, human–AI teaming can produce more complementary, reliable decisions than either humans or AI could reach alone; when it is not, teaming can lead to worse outcomes than either acting independently. In practice, that relationship spans a spectrum from fully manual to fully autonomous: an AI system might offer a second opinion to a human decision maker, pause and defer to an expert, or act on its own. Some systems need little or no ongoing oversight, while others require it because of how they are used and the consequences if they fail. Across design, development, evaluation, and deployment, cross-functional, independent reviews—whether run internally or through external audit—help bring technical, legal, security, and privacy perspectives into those decisions.
+
 Human-in-the-Loop (HITL) is the intentional integration of human judgment at critical phases of an AI system’s lifecycle to guide behavior, correct errors, and ensure safety. HITL establishes the boundaries of shared responsibility between humans and algorithms. While HITL principles apply from initial data labeling through model training, this note focuses specifically on post-deployment human oversight and presents a draft checklist for designing effective oversight mechanisms.
 
 ***This note will focus on enterprise applications.***
