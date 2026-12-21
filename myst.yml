@@ -42,6 +42,10 @@ project:
         - file: operationalise/ops_13_guardrails.md
         - file: operationalise/ops_14_human_oversight.md
         - file: operationalise/ops_15_evals.md
+          children:
+            - file: operationalise/ops_15_02_agent_evals.md
+            - file: operationalise/ops_15_01_llm_as_judge.md
+            - file: operationalise/ops_15_03_red_teaming.md
         - file: operationalise/ops_16_runtime_controls.md
         - file: operationalise/ops_17_governance_as_code.md
         - file: operationalise/ops_18_traceability.md
