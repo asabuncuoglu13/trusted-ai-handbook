@@ -1,0 +1,48 @@
+%% Based on the Bounded Agents paper: https://arxiv.org/pdf/2608.15888 
+sequenceDiagram
+    autonumber
+    actor Human as Human Initiator (p0)
+    participant Orch as Orchestrator Agent (p1)
+    participant Sub as Delegated Sub-Agent (p2)
+    box Gateway / Infrastructure Boundary
+        participant PEP as PEP Gateway <br> (Policy Enforcement Point) 
+        participant PDP as PDP Evaluator <br> (Policy Decision Point)
+    end
+    participant Store as Evidence Store (Immutable)
+    participant Tool as Backend Tool / MCP Server
+
+    %% 1. Session Initialization
+    Human->>Orch: 1. Start Task (Prompt)
+    PEP->>PEP: 2. Mint Base Authorization Envelope (p0 Scope, Budget B0, Intent Ψ)
+
+    %% 2. Recursive Delegation
+    Orch->>Sub: 3. Delegate Sub-task
+    PEP->>PEP: 4. Scope Attenuation: S(p2) = S(p1) ∩ S_role(p2)<br/>Budget Attenuation: B2 ≤ B1
+
+    %% 3. Action Proposal & Evaluation Hot-Path
+    Sub->>PEP: 5. Propose Tool Action (action_type, target_resource)
+    
+    rect rgb(240, 244, 248)
+        Note over PEP,PDP: Action Evaluation Hot-Path (Conditions C1 - C6)
+        PEP->>PDP: 6. Evaluate Admissibility
+        PDP->>PDP: Check C1: Identity & Principal Chain Validity
+        PDP->>PDP: Check C2a: Scope Attenuation (Resource / Action / Data)
+        PDP->>PDP: Check C2b: Composition Closure (H_session ∪ {a} ∉ X)
+        PDP->>PDP: Check C2c: Budget Conformance (BR_consumed + blast ≤ β_max)
+        PDP->>PDP: Check C3: Context Binding (Session, Policy, Nonce)
+        PDP->>PDP: Check C4: Approval Binding (Impact Score vs. Approval Token)
+        PDP->>PDP: Check C6: Intent Specification Binding (Ψ)
+        PDP-->>PEP: 7. Result: ADMIT
+    end
+
+    %% 4. Evidence Commitment & Execution
+    PEP->>Store: 8. Commit Tamper-Evident Package (SHA-256 Hash Chain - C5)
+    alt Commit Success
+        Store-->>PEP: Ack Package Hash
+        PEP->>Tool: 9. Dispatch Action Execution
+        Tool-->>PEP: Return Raw Execution Result
+        PEP-->>Sub: 10. Forward Safe Tool Result
+    else Store Failure / Unavailable
+        Store-->>PEP: Error / Timeout
+        PEP-->>Sub: DENY (Fail-Closed: Evidence Sink Unreachable)
+    end
