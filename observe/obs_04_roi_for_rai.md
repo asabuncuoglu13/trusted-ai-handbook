@@ -4,7 +4,7 @@ title: "ROI for RAI"
 
 # ROI for RAI
 
-Responsible AI (RAI) activities are sometimes presented as activities that must demonstrate a financial return. In this context, a conventional return-on-investment (ROI) calculation is not a useful measure. A better question is how to streamline governance and compliance, embed RAI practices into everyday engineering (so that [we can eventually eliminate RAI!](../README.md)), and help AI-enabled value streams start and operate faster.
+Responsible AI (RAI) activities are sometimes presented as activities that must demonstrate a financial return. In this context, a conventional return-on-investment (ROI) calculation is not a useful measure. A better question is how to streamline governance and compliance, embed RAI practices into everyday engineering (so that [we can eventually eliminate RAI!](../index.md)), and help AI-enabled value streams start and operate faster.
 
 > Brakes and seat belts in a car provide a useful analogy here: they support safe, dependable use of a car, but are rarely justified by a standalone sales return. RAI plays a similar enabling role for AI systems.
 

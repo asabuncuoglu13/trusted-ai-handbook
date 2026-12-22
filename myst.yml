@@ -56,7 +56,7 @@ project:
         - file: observe/obs_02_monitoring.md
         - file: observe/obs_03_incident_management.md
         - file: observe/obs_04_roi_for_rai.md
-        - file: observe/obs_05_regulatory_context.md
+        - file: observe/obs_05_regulatory_compliance.md
         - file: observe/obs_06_assurance.md
     - title: Field Notes
       children:
