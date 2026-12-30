@@ -153,3 +153,4 @@ When navigating this space, I frequently rely on the following foundational rese
 - A guide to failure in machine learning: reliability and robustness from foundations to practice (https://arxiv.org/abs/2503.00563) 
 - Taxonomy of failure mode in agentic AI systems ([Microsoft Whitepaper Link](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Taxonomy-of-Failure-Mode-in-Agentic-AI-Systems-Whitepaper.pdf))
 - Dissecting bug triggers and failure modes in modern agentic frameworks (https://arxiv.org/abs/2604.08906)
+- Failures and Fault Modes in AI Engineering: <https://arxiv.org/html/2407.00125v1>
