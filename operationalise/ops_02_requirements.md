@@ -207,3 +207,5 @@ Before committing to implementation of an AI feature or agentic workflow, walk t
 - **Belani, H., Vuković, M., & Car, Ž. (2019).** *Requirements Engineering Challenges in Building AI-Based Complex Systems.* IEEE REW. <https://doi.org/10.1109/REW.2019.00051> — Maps core RE challenges across data, model, and system layers.
 - **Ahmad, K., Abdelrazek, M., Arora, C., Bano, M., & Grundy, J. (2023).** *Requirements engineering for artificial intelligence systems: A systematic mapping study.* Information and Software Technology, 158, 107176. <https://doi.org/10.1016/j.infsof.2023.107176> — Broad survey of methods, notations, and gaps in RE for AI.
 - **Amershi, S., et al. (2019).** *Software Engineering for Machine Learning: A Case Study.* {cite}`amershi_software_2019` — Documents how ML workflows reshape requirements, testing, and lifecycle iteration at scale.
+
+- [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html) Google's foundational paper on ML's dependency problem
