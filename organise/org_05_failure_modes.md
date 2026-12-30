@@ -18,6 +18,10 @@ We can categorise the sources of failure into three distinct but interconnected 
 
 These failures are rooted in the static, version-controlled components of the AI system and often reflect a failure to meet the initial design requirements. For example, Heim et al.'s taxonomy [^heim25] provides a solid starting point for understanding functional AI system failures by focusing on technical failure modes, primarily those rooted in reliability and robustness.
 
+```{margin}
+It is easy to focus on controls that can be measured against system-level specifications. Yet [Anthropic's postmortem of three recent issues](https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues) shows how infrastructure bugs and a compiler miscompilation can degrade model outputs. Similar issues surface in deep-learning framework repositories, and Thinking Machines has recently focused on this area too. We need pathways to connect low-level reliability evidence to high-level governance mechanisms.
+```
+
 | Static Components (Objects) | Description |
 | :---- | :---- |
 | **Data**  | Failure due to data quality (“garbage in, garbage out”), poor labelling, or unaddressed historical bias |
@@ -139,3 +143,13 @@ The following are potential governance failure modes identified while developing
 As seen here, most governance failure modes stem from not enabling the right channels to share information.
 
 [^heim25]: Heim, Eric, Oren Wright, and David Shriver. "A guide to failure in machine learning: reliability and robustness from foundations to practice." arXiv preprint [arXiv:2503.00563](https://arxiv.org/abs/2503.00563) (2025).
+
+# Useful Resources
+
+When navigating this space, I frequently rely on the following foundational research and industry frameworks:
+
+- Of course, NASA’s SE Handbook: SW Failure Modes and Effect Analysis (This gives the fundamentals. I always check aviation, energy, and any other critical infrastructure guidelines when it comes to failure modes. They invest a lot in identifying failure modes and analysing them effectively!)
+- Why do multi-agent LLM systems fail? (https://arxiv.org/abs/2503.13657)
+- A guide to failure in machine learning: reliability and robustness from foundations to practice (https://arxiv.org/abs/2503.00563) 
+- Taxonomy of failure mode in agentic AI systems ([Microsoft Whitepaper Link](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Taxonomy-of-Failure-Mode-in-Agentic-AI-Systems-Whitepaper.pdf))
+- Dissecting bug triggers and failure modes in modern agentic frameworks (https://arxiv.org/abs/2604.08906)
